@@ -1,0 +1,64 @@
+let keranjang = [];
+
+function tambahKeranjang(namaProduk) {
+  keranjang.push(namaProduk);
+  tampilkanKeranjang();
+}
+
+function tampilkanKeranjang() {
+  let list = document.getElementById("keranjang");
+  list.innerHTML = "";
+
+  keranjang.forEach(item => {
+    let li = document.createElement("li");
+    li.textContent = item;
+    list.appendChild(li);
+  });
+}body {
+  font-family: Arial;
+  text-align: center;
+}
+
+.produk {
+  border: 1px solid #ccc;
+  display: inline-block;
+  padding: 10px;
+  margin: 10px;
+  width: 200px;
+}<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Toko Online Andre</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Toko Online Andre</h1>
+
+<div class="produk">
+  <img src="https://via.placeholder.com/150">
+  <h3>Sepatu Keren</h3>
+  <p>Rp 250.000</p>
+  <button onclick="tambahKeranjang('Sepatu Keren')">Beli</button>
+</div>
+
+<div class="produk">
+  <img src="https://via.placeholder.com/150">
+  <h3>Kaos Keren</h3>
+  <p>Rp 100.000</p>
+  <button onclick="tambahKeranjang('Kaos Keren')">Beli</button>
+</div>
+
+<h2>Keranjang:</h2>
+<ul id="keranjang"></ul>
+
+<script src="script.js"></script>
+</body>
+</html>< lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Commerce !DOCTYPE html>
+<htmlWebsite</title>
+    <link rel="stylesheet" href="styles.css"> <!-- Tautan ke file
